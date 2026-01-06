@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Bimbel Ranking #1</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Deva:wght@100..800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="css/vendor/aos/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link href="css/stylesheet.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+  <!-- ======= Home ======= -->
+  <section class="hero" id="home" data-aos="fade-down">
+    <header class="header-overlay">
+        <div class="toggler-wrapper">
+        <div class="toggler" onclick="toggleMenu(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+        <nav class="menu" id="menu">
+            <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#room">Class</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#cabang">Cabang</a></li>
+            <li><a href="#footer">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+    <div class="buttons">
+        <a href="student/index.php" class="btn reservasi">As Student</a>
+        <a href="admin/login.php" class="btn admin">As Admin</a>
+      </div>
+  </section>
+  <!-- ======= About Section ======= -->
+  <section id="about" class="about">
+    <img src="image/about.png" class="img-fluid" alt="ABOUT">
+  </section>
+  <!-- End About Section -->
+
+    <!-- class Section -->
+    <section id="room" data-aos="fade-up">
+      <h2><b>Class</b></h2>
+      <p class="text-center" style="max-width: 700px; margin: 0 auto; color: #272727;">
+      Pilih kelas bimbel terbaik untukmu. Dari SD, SMP, hingga SMA, dengan pilihan kelas reguler dan exclusive
+      </p><br>
+      <div class="daftar-room">
+        <div class="room-card" data-aos="fade-right">
+          <img src="image/class/SD.png" class="img-fluid" alt="SD">
+          <div class="content hidden">
+            <h3><b>SD</b></h3>
+            <h3><b>Reguler</b></h3>
+            <p class="price">Rp85.000 / bulan</p>
+            <ul class="deskripsi">
+              <li>Hari belajar: 3 hari / minggu</li>
+              <li>Durasi: 1,5 jam</li>
+            </ul>
+            <a href="daftar/form-pendaftaran.php?kelas=sd-reguler" class="box-daftar">Daftar Sekarang</a>
+          </div>
+        </div>
+        <div class="room-card" data-aos="fade-right">
+          <img src="image/class/SD.png" class="img-fluid" alt="SD">
+          <div class="content">
+            <h3><b>SD</b></h3>
+            <h3><b>Exclusive</b></h3>
+            <p class="price">Rp100.000 / bulan</p>
+            <ul class="deskripsi">
+              <li>Hari belajar: 5 hari / minggu</li>
+              <li>Durasi: 1,5 jam</li>
+            </ul>
+            <a href="daftar/form-pendaftaran.php?kelas=sd-exclusive" class="box-daftar">Daftar Sekarang</a>
+          </div>
+        </div>
+        <div class="room-card" data-aos="fade-right">
+          <img src="image/class/SMP.png" alt="SMP">
+          <div class="content">
+            <h3><b>SMP</b></h3>
+            <h3><b>Reguler</b></h3>
+            <p class="price">Rp120.000 / bulan</p>
+            <ul class="deskripsi">
+              <li>Hari belajar: 3 hari / minggu</li>
+              <li>Durasi: 1,5 jam</li>
+            </ul>
+            <a href="daftar/form-pendaftaran.php?kelas=smp-reguler" class="box-daftar">Daftar Sekarang</a>      
+          </div>
+        </div>
+        <div class="room-card" data-aos="fade-right">
+          <img src="image/class/SMA.png" alt="SMA">
+          <div class="content">
+            <h3><b>SMA</b></h3>
+            <h3><b>Reguler</b></h3>
+            <p class="price">Rp145.000 / bulan</p>
+            <ul class="deskripsi">
+              <li>Hari belajar: 3 hari / minggu</li>
+              <li>Durasi: 1,5 jam</li>
+            </ul>
+          <a href="daftar/form-pendaftaran.php?kelas=sma-reguler" class="box-daftar">Daftar Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>   
+    <!-- End Class Section -->
+
+    <!-- Activities Section -->
+<section class="activities" id="activities">
+  <div class="activities-container" data-aos="fade-right">
+    <h2>Activities</h2>
+    <div class="swiper activities-slider">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <img src="image/activities/study.png" alt="Study">
+            <div class="caption">Study</div>
+            <div class="desc">
+              Kegiatan belajar terjadwal untuk membantu siswa memahami materi pelajaran dengan baik.
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <img src="image/activities/evaluasi.png" alt="Evaluasi">
+            <div class="caption">Evaluasi</div>
+            <div class="desc">
+              Penilaian berkala melalui latihan dan tes untuk mengukur pemahaman siswa serta mengetahui perkembangan belajar secara bertahap.
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <img src="image/activities/konsultasi_belajar.png" alt="Konsultasi Belajar">
+            <div class="caption">Konsultasi Belajar</div>
+            <div class="desc">
+              Sesi tanya jawab antara siswa dan pengajar untuk membahas kesulitan belajar dan mendapatkan solusi yang tepat sesuai kebutuhan siswa.
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <img src="image/activities/movie_learning.png" alt="Movie Learning">
+            <div class="caption">Movie</div>
+            <div class="desc">
+              Kegiatan belajar melalui film edukatif untuk meningkatkan pemahaman dan minat belajar siswa dengan cara yang menyenangkan.
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <img src="image/activities/kompetisi.png" alt="Kompetisi">
+            <div class="caption">Kompetisi</div>
+            <div class="desc">
+              Perlombaan akademik untuk melatih kepercayaan diri, kemampuan berpikir, dan semangat berprestasi siswa.
+            </div>
+          </div>
+          </div>
+        </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+    <!-- End Activities Section -->
+
+
+    <!-- ======= Cabang Section ======= -->
+<section id="cabang" class="cabang">
+  <div class="container">
+
+    <div class="section-title text-center" data-aos="fade-up">
+      <h2>Cabang</h2>
+      <p>
+        Nikmati berbagai layanan unggulan yang kami sediakan untuk mendukung
+        proses belajar siswa agar lebih efektif, nyaman, dan berkesan.
+      </p>
+      <br><br>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-4 d-flex align-items-stretch mb-4"
+           data-aos="fade-up">
+        <div class="cabang-card text-center">
+          <div class="cabang-icon">
+            <i class="bi bi-house-fill"></i>
+          </div>
+          <h4>Sukatani</h4>
+          <p>
+            Jl. Pendidikan Raya No. 12, Kp. Sukatani Tengah,
+            Desa Sukatani, Kec. Sukatani,
+            Kab. Tangerang, Banten 15730
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 d-flex align-items-stretch mb-4"
+           data-aos="fade-up" data-aos-delay="100">
+        <div class="cabang-card text-center">
+          <div class="cabang-icon">
+            <i class="bi bi-house-fill"></i>
+          </div>
+          <h4>Rajeg</h4>
+          <p>
+            Jl. Raya Rajeg No. 25, Kp. Sukatani,
+            Desa Rajeg, Kec. Rajeg,
+            Kab. Tangerang, Banten 15540
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 d-flex align-items-stretch mb-4"
+           data-aos="fade-up" data-aos-delay="200">
+        <div class="cabang-card text-center">
+          <div class="cabang-icon">
+            <i class="bi bi-house-fill"></i>
+          </div>
+          <h4>Royal</h4>
+          <p>
+            Perumahan Royal Rajeg Residence, Block B No. 12,
+            RT 004/RW 006, Desa Rajeg,
+            Kec. Rajeg, Kab. Tangerang, Banten 15540
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- End Cabang Section -->
+
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-info">
+              <h3>Bimbel Ranking#1</h3>
+              <p>
+                Kab. Tangerang, Kota Tangerang,
+                Banten<br><br>
+                <strong>Phone:</strong> +62 813 1535 2350<br>
+                <strong>Email:</strong> bimbel_ranking#1@gmail.com<br>
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li></i> <a href="#about">About</a></li>
+              <li></i> <a href="#room">Class</a></li>
+              <li></i> <a href="php/reservasi.php">Information</a></li>
+              <li></i> <a href="#gallery">Activities</a></li>
+              <li></i> <a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+
+          <div class="col-lg-4 col-md-6 footer-newsletter">
+            <h4>Newsletter Kami</h4>
+            <p>Dapatkan informasi terbaru seputar program bimbingan belajar, jadwal kelas, kegiatan, serta promo menarik langsung ke email Anda. Ayo Bergabung dan Tingkatkan Prestasi Belajar Bersama Kami Sekarang!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>Bimbel Ranking#1</span></strong>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+  
+  <!-- AOS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="css/vendor/aos/aos.js"></script>
+  <script src="js/script.js"></script>
+
+
+
+</body>
+</html>

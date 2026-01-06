@@ -1,0 +1,268 @@
+/* =========================
+   GLOBAL THEME
+========================= */
+:root {
+  --blue: #0d6efd;
+  --blue-glow: rgba(13,110,253,.55);
+  --dark: #0b1220;
+  --dark-soft: #111827;
+  --text-light: #e5e7eb;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(135deg, #0b1220, #020617) !important;
+  color: var(--text-light);
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+.app-header {
+  background: linear-gradient(90deg, #020617, #0b1220) !important;
+  border-bottom: 1px solid rgba(255,255,255,.05);
+  box-shadow: 0 0 25px var(--blue-glow);
+}
+
+.app-header .nav-link,
+.app-header .navbar-brand {
+  color: var(--text-light) !important;
+}
+
+.app-header .nav-link:hover {
+  color: #fff !important;
+  text-shadow: 0 0 8px var(--blue-glow);
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.app-sidebar {
+  background: linear-gradient(180deg, #020617, #020617) !important;
+  box-shadow: 4px 0 30px rgba(13,110,253,.25);
+}
+
+/* Brand / Logo Area */
+.sidebar-brand {
+  border-bottom: 1px solid rgba(255,255,255,.05);
+}
+
+.sidebar-brand .brand-text {
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  color: #fff !important;
+  text-shadow:
+    0 0 6px var(--blue-glow),
+    0 0 12px rgba(13,110,253,.4);
+}
+
+/* Logo */
+.brand-image {
+  filter: drop-shadow(0 0 6px var(--blue-glow));
+}
+
+/* =========================
+   SIDEBAR MENU
+========================= */
+.nav-sidebar .nav-link {
+  color: #cbd5e1 !important;
+  border-radius: 8px;
+  margin: 4px 10px;
+  transition: .25s;
+}
+
+.nav-sidebar .nav-link:hover {
+  background: rgba(13,110,253,.15);
+  color: #fff !important;
+  box-shadow: inset 4px 0 0 var(--blue);
+}
+
+.nav-sidebar .nav-link.active {
+  background: linear-gradient(90deg, rgba(13,110,253,.25), transparent);
+  color: #fff !important;
+  box-shadow:
+    inset 4px 0 0 var(--blue),
+    0 0 12px var(--blue-glow);
+}
+
+/* ICON */
+.nav-sidebar .nav-icon {
+  color: var(--blue);
+  filter: drop-shadow(0 0 6px var(--blue-glow));
+}
+
+/* =========================
+   CONTENT / CARD
+========================= */
+.card {
+  background: #020617;
+  border: 1px solid rgba(255,255,255,.05);
+  box-shadow: 0 0 20px rgba(13,110,253,.15);
+}
+
+.card-header {
+  border-bottom: 1px solid rgba(255,255,255,.05);
+  color: #fff;
+}
+
+/* =========================
+   DASHBOARD BOX
+========================= */
+.small-box {
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(13,110,253,.25);
+  transition: .3s;
+}
+
+.small-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 40px var(--blue-glow);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.app-footer {
+  background: #020617;
+  border-top: 1px solid rgba(255,255,255,.05);
+  color: #94a3b8;
+}
+
+/* =========================
+   SIDEBAR MENU FIX & GLOW
+========================= */
+
+.sidebar-menu .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-menu .nav-link.active {
+  background: linear-gradient(
+    90deg,
+    rgba(13,110,253,.35),
+    rgba(0,0,0,.6)
+  );
+  box-shadow:
+    inset 4px 0 0 #0d6efd,
+    0 0 18px rgba(13,110,253,.45);
+}
+
+.sidebar-menu .nav-link:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(13,110,253,.22),
+    transparent
+  );
+}
+
+.sidebar-menu .nav-icon {
+  font-size: 1.1rem;
+  filter: drop-shadow(0 0 6px rgba(13,110,253,.6));
+}
+
+/* Treeview open */
+.menu-open > .nav-link {
+  color: #fff !important;
+}
+
+
+/* =========================
+   SIDEBAR BACKGROUND FIX
+========================= */
+
+/* Sidebar dibuat lebih solid & beda dari page */
+.app-sidebar {
+  background: linear-gradient(
+    180deg,
+    #020617,
+    #000814
+  ) !important;
+
+  box-shadow:
+    4px 0 40px rgba(13,110,253,.35),
+    inset -1px 0 0 rgba(255,255,255,.04);
+}
+
+/* =========================
+   LOGO & BRAND SEPARATOR
+========================= */
+
+/* Area logo */
+.sidebar-brand {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    #020617,
+    #000814
+  );
+  padding: 18px 16px 16px;
+}
+
+/* Garis pemisah bawah logo */
+.sidebar-brand::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #0d6efd,
+    transparent
+  );
+
+  box-shadow: 0 0 12px rgba(13,110,253,.65);
+}
+
+/* Logo image lebih hidup */
+.brand-image {
+  filter:
+    drop-shadow(0 0 6px rgba(13,110,253,.55))
+    drop-shadow(0 0 14px rgba(13,110,253,.35));
+}
+
+/* Teks nama bimbel */
+.sidebar-brand .brand-text {
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  font-size: 1.05rem;
+}
+
+/* =========================
+   EXTRA DEPTH SIDEBAR MENU
+========================= */
+
+.sidebar-menu {
+  padding-top: 10px;
+}
+
+.nav-sidebar .nav-link {
+  border-radius: 10px;
+}
+
+/* Hover lebih halus */
+.nav-sidebar .nav-link:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(13,110,253,.25),
+    rgba(0,0,0,.5)
+  );
+}
+
+/* animasi halaman masuk */
+.page-animate {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.page-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
